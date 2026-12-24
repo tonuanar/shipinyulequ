@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tonuanar.github.io/shipinyulequ/sitemap.xml
